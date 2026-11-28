@@ -1,0 +1,130 @@
+/* ==========================================================================
+   Future Dreams IT Resource — responsive + accessibility overrides
+   ========================================================================== */
+
+/* ---------- Large laptops ---------- */
+@media (max-width:1280px){
+  .nav__list a{padding:9px 13px}
+  .g-1{right:34%}
+}
+
+/* ---------- Tablet landscape ---------- */
+@media (max-width:1100px){
+  .nav{display:none}
+  .burger{display:block}
+  .header__cta{margin-left:auto}
+  .founder__grid{grid-template-columns:1fr}
+  .founder__photo{max-width:480px;margin-inline:auto;width:100%}
+  .about__grid,.services__grid,.contact__grid,.work__head{grid-template-columns:1fr}
+  .about__text,.services__intro{position:static}
+  .work__head{align-items:start}
+  .stage{grid-template-columns:1fr}
+  .stage__panel{opacity:1}
+  .stage__glow{right:4%}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .p-grid .p-card.s7,.p-grid .p-card.s5,.p-grid .p-card.s4{grid-column:span 6}
+  .p-card.off{margin-top:0}
+  .p-grid .p-card:nth-child(even of :not(.is-hidden)){margin-top:clamp(20px,4vw,48px)}
+  .modal__sheet{grid-template-columns:1fr}
+  .modal__body{padding:6px clamp(18px,3vw,32px) clamp(22px,3vw,36px)}
+  .modal__close{position:fixed}
+  .glass.g-1{right:auto;left:6%;top:auto;bottom:16%}
+  .glass.g-2{right:5%;top:19%}
+  .glass.g-3{right:8%;bottom:14%}
+  .orbit{opacity:.4}
+}
+
+/* ---------- Tablet portrait ---------- */
+@media (max-width:860px){
+  .track{grid-template-columns:1fr;gap:0;padding-left:34px}
+  .track__line{left:6px;right:auto;top:8px;bottom:8px;width:2px;height:auto}
+  .track__line i{width:100%;height:100%;transform:scaleY(var(--p));transform-origin:top}
+  .step{padding:0 0 38px}
+  .step:last-of-type{padding-bottom:0}
+  .step__n{font-size:2.4rem}
+  .step__dot{position:absolute;left:-34px;top:12px;margin:0;transform:translateX(-0px)}
+  .footer__inner{grid-template-columns:1fr 1fr}
+  .footer__brand{grid-column:1/-1}
+  .hero__title{max-width:none}
+  .glass.g-3{display:none}
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width:640px){
+  body{font-size:1rem}
+  :root{--header-h:68px}
+  .brand__text small{display:none}
+  .brand__text{font-size:1rem}
+  .header__cta{display:none}
+  .burger{margin-left:auto}
+  .hero{padding-bottom:110px;align-items:flex-end}
+  .hero__title{font-size:clamp(2.1rem,10.6vw,3.2rem);margin-bottom:20px}
+  .hero__cta .btn{width:100%}
+  .glass.g-1{display:none}
+  .glass.g-2{right:4%;top:calc(var(--header-h) + 14px)}
+  .scroll-cue{display:none}
+  .cards{grid-template-columns:1fr}
+  .p-grid .p-card.s7,.p-grid .p-card.s5,.p-grid .p-card.s4{grid-column:1/-1}
+  .p-grid .p-card:nth-child(even of :not(.is-hidden)){margin-top:0}
+  .p-card__reveal{display:none}
+  .p-card__caption{flex-direction:column;align-items:flex-start;gap:4px;padding-top:14px}
+  .p-card__cat{text-align:left}
+  .bento{grid-template-columns:1fr}
+  .bento__item,.bento__item.b-lg{grid-column:auto;min-height:220px}
+  .field-row{grid-template-columns:1fr}
+  .tech{width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:24px;gap:8px}
+  .tech b{width:44px;height:44px;border-radius:14px;font-size:1rem}
+  .tech span{font-size:.7rem;padding:0 6px}
+  .ring-stage{height:340px}
+  .ring-stage.is-static .tech{width:calc(50% - 8px);height:112px}
+  .modal{padding:0;align-items:end}
+  .modal__sheet{max-height:94vh;border-radius:24px 24px 0 0}
+  .modal__thumbs button{width:84px}
+  .modal__actions{flex-direction:column;align-items:stretch}
+  .modal__actions .btn{width:100%}
+  .modal__nav{justify-content:center}
+  .footer__inner{grid-template-columns:1fr}
+  .stage__actions .btn{width:100%}
+  .lightbox__nav{top:auto;bottom:70px;transform:none}
+  .lightbox__nav:hover{transform:scale(1.06)}
+  .wa-fab{width:52px;height:52px;font-size:1.5rem}
+  .rail__item{width:150px}
+}
+
+/* ---------- Touch: no hover-only content ---------- */
+@media (hover:none){
+  .p-card__reveal{transform:none;background:linear-gradient(to top,rgba(10,16,29,.92),transparent)}
+  .p-card__reveal p{display:none}
+  .p-card__reveal{padding:46px 14px 14px;justify-content:flex-end}
+  .stage__panel{opacity:1}
+  .cursor{display:none}
+}
+@media (hover:none) and (max-width:640px){
+  .p-card__reveal{display:none}
+}
+
+/* ---------- Very wide ---------- */
+@media (min-width:1700px){
+  :root{--max:1480px}
+  .hero__title{font-size:6.6rem}
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  .marquee__track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:0 var(--gutter);gap:14px 26px}
+  .marquee__track>*:nth-child(n+17){display:none}
+  .cursor,.preloader{display:none}
+  .has-cursor,.has-cursor a,.has-cursor button,.has-cursor label,.has-cursor select{cursor:auto}
+  .p-card__reveal{transform:none}
+  .step{opacity:1}
+  .blob{animation:none}
+  .glass__in{animation:none}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .preloader,.cursor,.progress,.header,.mobile-menu,.wa-fab,.hero__canvas,.scroll-cue,.modal,.lightbox{display:none!important}
+  .section{padding:30px 0}
+}
