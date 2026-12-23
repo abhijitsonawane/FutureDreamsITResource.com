@@ -1,11 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Future Dreams IT Resource | Website, Software, Mobile App &amp; AI Solutions</title>
-  <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
   <meta name="description" content="Future Dreams IT Resource is a complete digital solutions partner — website development, custom software, mobile apps, AI &amp; automation and UI/UX design. Call +91 96898 27518.">
   <meta name="theme-color" content="#101828">
   <meta name="author" content="Future Dreams IT Resource">
@@ -36,7 +34,7 @@
     "name": "Future Dreams IT Resource",
     "description": "Website development, software development, mobile apps, AI & automation, UI/UX design and digital solutions.",
     "telephone": "+91 96898 27518",
-    "address": { "@type": "PostalAddress", "addressLocality": "Amalner", "addressRegion": "Maharashtra", "addressCountry": "IN" }
+    "address": { "@type": "PostalAddress", "streetAddress": "Office No. 17, Hasim Premji Complex", "addressLocality": "Amalner", "addressRegion": "Maharashtra", "addressCountry": "IN" }
   }
   </script>
 </head>
@@ -192,11 +190,15 @@
 
     <!-- ============ FOUNDER ============ -->
     <section class="section founder" id="founder" aria-labelledby="founder-title">
+      <span class="founder__bg" aria-hidden="true">Founder</span>
       <div class="container founder__grid">
         <figure class="founder__photo" data-tilt data-tilt-max="7" data-reveal="scale">
           <span class="founder__glow" aria-hidden="true"></span>
           <img src="assets/images/founder-lg.webp" srcset="assets/images/founder-sm.webp 560w, assets/images/founder-lg.webp 960w" sizes="(min-width:900px) 38vw, 90vw" width="960" height="1200" alt="Portrait of Abhijit Sonawane, founder of Future Dreams IT Resource" loading="lazy" decoding="async">
           <figcaption class="founder__tag"><span class="pulse" aria-hidden="true"></span> Founder</figcaption>
+          <span class="founder__float f1" aria-hidden="true">UI/UX Design</span>
+          <span class="founder__float f2" aria-hidden="true">Frontend Development</span>
+          <span class="founder__float f3" aria-hidden="true">5+ years experience</span>
         </figure>
         <div class="founder__text">
           <p class="eyebrow" data-reveal>Meet the founder</p>
@@ -204,11 +206,38 @@
           <p class="founder__role" data-reveal>Founder, Future Dreams IT Resource</p>
           <p class="lead" data-reveal>Abhijit is a UI/UX designer and frontend developer who started Future Dreams IT Resource to bring thoughtful design and dependable engineering to schools, institutions and local businesses.</p>
           <p data-reveal>He works hands-on with every client, from the first conversation to launch and support, so each project stays true to its purpose and easy for real people to use.</p>
-          <ul class="founder__chips" role="list" data-reveal>
-            <li>UI/UX Designer</li><li>Frontend Developer</li><li>B.E. Computer Engineering</li>
-          </ul>
-          <a class="btn btn--dark" href="#contact" data-magnetic data-reveal><span>Talk to Abhijit</span><svg><use href="#i-arrow"/></svg></a>
+          <dl class="founder__facts" data-reveal>
+            <div><dt>Role</dt><dd>UI/UX Designer &amp; Frontend Developer</dd></div>
+            <div><dt>Education</dt><dd>B.E. Computer Engineering</dd></div>
+            <div><dt>Certified in</dt><dd>UI/UX Design (Flix IT) · UX (NSDC) · Web Design (Sunet Infotech)</dd></div>
+            <div><dt>Based in</dt><dd>Amalner, Maharashtra</dd></div>
+          </dl>
+          <div class="founder__cta" data-reveal>
+            <a class="btn btn--dark" href="#contact" data-magnetic><span>Talk to Abhijit</span><svg><use href="#i-arrow"/></svg></a>
+            <a class="founder__link" href="https://wa.me/919689827518" target="_blank" rel="noopener noreferrer">Message on WhatsApp <svg><use href="#i-arrow"/></svg></a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" aria-label="Our approach">
+      <div class="container">
+        <p class="statement__text" data-words>We design with imagination, engineer with discipline and launch products that help schools, hospitals, institutions and businesses run better.</p>
+      </div>
+    </section>
+
+    <!-- ============ SOUND FAMILIAR ============ -->
+    <section class="section pain" id="problems" aria-labelledby="pain-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Sound familiar?</p>
+        <h2 class="h2" id="pain-title" data-split>Problems we love <span class="serif accent">to solve.</span></h2>
+        <ol class="pain__list">
+          <li class="pain__row" data-reveal><span class="pain__n">01</span><h3>“Our records live in registers and spreadsheets.”</h3><p>We build management software — fees, patients, donations, reports — that keeps everything in one place and one click away.</p></li>
+          <li class="pain__row" data-reveal><span class="pain__n">02</span><h3>“We answer the same questions all day.”</h3><p>Reminders, confirmations and receipts can be automated, so your team spends time on people instead of paperwork.</p></li>
+          <li class="pain__row" data-reveal><span class="pain__n">03</span><h3>“Our website looks old — or doesn’t exist.”</h3><p>Fast, beautiful, mobile-first websites that explain who you are and make it easy to get in touch.</p></li>
+          <li class="pain__row" data-reveal><span class="pain__n">04</span><h3>“Our software can’t change when we need it to.”</h3><p>Custom-built systems grow with your organisation, with technical support that stays after launch.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -357,7 +386,59 @@
       </div>
     </section>
 
+    <!-- ============ STORY (scroll-driven 3D) ============ -->
+    <section class="story section--dark sheet" id="story" aria-label="How we build">
+      <div class="story__pin">
+        <canvas class="story__canvas" id="storyCanvas" aria-hidden="true"></canvas>
+        <div class="story__glow" aria-hidden="true"></div>
+        <div class="container story__copy">
+          <p class="eyebrow eyebrow--light">How we build</p>
+          <div class="story__panels">
+            <article class="story__panel is-active" data-step="0"><span class="story__n">01</span><h3>Ideas become <span class="serif accent">interfaces.</span></h3><p>We shape structure, flows and visuals into designs you can react to — before a single line of code is written.</p></article>
+            <article class="story__panel" data-step="1"><span class="story__n">02</span><h3>Engineered to <span class="serif accent">last.</span></h3><p>Clean, scalable code, built module by module and tested on real devices so it keeps working.</p></article>
+            <article class="story__panel" data-step="2"><span class="story__n">03</span><h3>Intelligence <span class="serif accent">built in.</span></h3><p>Automation and AI woven into your workflow, so repetitive work quietly disappears.</p></article>
+            <article class="story__panel" data-step="3"><span class="story__n">04</span><h3>Live, supported, <span class="serif accent">growing.</span></h3><p>A careful launch, then ongoing support and improvements as your organisation evolves.</p></article>
+          </div>
+          <div class="story__dots" role="tablist" aria-label="Story steps">
+            <button class="story__dot is-active" role="tab" aria-label="Step 1: Design"></button><button class="story__dot" role="tab" aria-label="Step 2: Build"></button><button class="story__dot" role="tab" aria-label="Step 3: Connect"></button><button class="story__dot" role="tab" aria-label="Step 4: Launch"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ PORTFOLIO ============ -->
+    <!-- ============ AI & AUTOMATION (interactive) ============ -->
+    <section class="section sheet ai" id="ai" aria-labelledby="ai-title">
+      <canvas class="ai__net" id="aiNet" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="ai__head">
+          <p class="eyebrow" data-reveal>AI &amp; Automation</p>
+          <h2 class="h2" id="ai-title" data-split>Let routine work <span class="serif accent">run itself.</span></h2>
+          <p class="lead" data-reveal>Pick a workflow and run it. These are example flows of the kind we build into school, clinic and institution software.</p>
+        </div>
+
+        <div class="ai__tabs" role="tablist" aria-label="Example workflows" data-reveal>
+          <button class="ai__tab is-active" role="tab" aria-selected="true" aria-controls="aiStage" data-scn="fees" id="tab-fees">School fee reminders</button>
+          <button class="ai__tab" role="tab" aria-selected="false" aria-controls="aiStage" data-scn="clinic" id="tab-clinic">Clinic appointments</button>
+          <button class="ai__tab" role="tab" aria-selected="false" aria-controls="aiStage" data-scn="donation" id="tab-donation">Donation receipts</button>
+        </div>
+
+        <div class="ai__stage" id="aiStage" role="tabpanel" aria-live="polite">
+          <ol class="ai__flow" id="aiFlow"></ol>
+          <div class="ai__side">
+            <div class="ai__detail glass-dark" id="aiDetail" aria-live="polite"></div>
+            <div class="ai__log" id="aiLog" role="log" aria-label="Workflow activity"><p class="ai__log-idle">Press “Run workflow” to watch it work.</p></div>
+            <div class="ai__ctrl">
+              <button class="btn btn--primary" id="aiRun" type="button"><span>Run workflow</span><svg><use href="#i-arrow"/></svg></button>
+              <label class="ai__auto"><input type="checkbox" id="aiAuto"> <span>Auto-run</span></label>
+            </div>
+          </div>
+        </div>
+
+        <p class="ai__cta" data-reveal>Want something like this for your organisation? <a href="#contact" data-service="AI &amp; Automation Solutions">Tell us what to automate <svg><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
     <section class="section section--dark sheet work" id="work" aria-labelledby="work-title">
       <div class="work__aurora" aria-hidden="true"></div>
       <div class="container">
@@ -368,6 +449,13 @@
           </div>
           <p class="lead lead--light" data-reveal>Every preview below is an actual screenshot of a website or software system built by Future Dreams IT Resource. Open any project to see it full size.</p>
         </header>
+
+
+        <div class="showcase" id="showcase" tabindex="0" role="region" aria-roledescription="3D carousel" aria-label="Project showcase. Drag or use the left and right arrow keys to rotate; press Enter to open the front project.">
+          <div class="sc-ring" id="scRing"></div>
+        </div>
+        <p class="showcase__label" id="scLabel" aria-hidden="true"></p>
+        <p class="showcase__hint">Drag to rotate · click a screen to open</p>
 
         <div class="filters" role="group" aria-label="Filter projects by category" id="filters" data-reveal>
           <button class="chip is-active" data-filter="all" aria-pressed="true">All <sup id="countAll"></sup></button>
@@ -462,6 +550,45 @@
       </div>
     </section>
 
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="reviews__head">
+          <div>
+            <p class="eyebrow" data-reveal>Kind words</p>
+            <h2 class="h2" id="reviews-title" data-split>What our clients <span class="serif accent">say.</span></h2>
+          </div>
+          <a class="reviews__badge" href="https://www.google.com/search?q=future+dreams+it+resource" target="_blank" rel="noopener noreferrer" data-reveal>
+            <span class="reviews__g" aria-hidden="true">G</span>
+            <span><strong>5.0</strong> <span class="stars" aria-hidden="true">★★★★★</span><small>6 Google reviews</small></span>
+          </a>
+        </header>
+        <div class="quotes">
+          <figure class="quote q-lg" data-tilt data-tilt-max="4" data-reveal>
+            <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>“Outstanding IT services! Excellent website design, professional support, and innovative software solutions. Highly satisfied with the quality and service. Highly recommended Future Dreams IT Resource!”</p></blockquote>
+            <figcaption><span class="quote__av" aria-hidden="true">A</span><span><strong>Anant Photography</strong><small>Google review</small></span></figcaption>
+          </figure>
+          <figure class="quote " data-tilt data-tilt-max="4" data-reveal>
+            <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>“Very satisfied with their service! Future Dreams IT Resource delivers professional IT solutions with great quality, timely support, and excellent customer care. Highly recommended!”</p></blockquote>
+            <figcaption><span class="quote__av" aria-hidden="true">M</span><span><strong>The Madhus Makeup</strong><small>Google review</small></span></figcaption>
+          </figure>
+          <figure class="quote " data-tilt data-tilt-max="4" data-reveal>
+            <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>“Excellent company and work”</p></blockquote>
+            <figcaption><span class="quote__av" aria-hidden="true">M</span><span><strong>Manoj Patil</strong><small>Google review</small></span></figcaption>
+          </figure>
+          <figure class="quote " data-tilt data-tilt-max="4" data-reveal>
+            <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>“Excellent Service Company”</p></blockquote>
+            <figcaption><span class="quote__av" aria-hidden="true">S</span><span><strong>Sahil Patil</strong><small>Google review</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="reviews__note" data-reveal>Reviews are shared by clients on Google Business Profile.</p>
+      </div>
+    </section>
+
     <!-- ============ PROCESS ============ -->
     <section class="section section--dark sheet process" id="process" aria-labelledby="process-title">
       <div class="container">
@@ -480,6 +607,26 @@
       </div>
     </section>
 
+    <!-- ============ FAQ ============ -->
+    <section class="section sheet faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="faq__intro">
+          <p class="eyebrow" data-reveal>Good to know</p>
+          <h2 class="h2" id="faq-title" data-split>Questions, <span class="serif accent">answered.</span></h2>
+          <p class="lead" data-reveal>Something else on your mind? Message us — we reply personally.</p>
+          <a class="btn btn--dark" href="#contact" data-magnetic data-reveal><span>Ask us anything</span><svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="faq__list" data-reveal>
+          <details class="faq__item"><summary>What do you build?<i aria-hidden="true"></i></summary><div><p>Websites, mobile apps, custom management software, AI and automation, UI/UX design, e-commerce and hosting with ongoing support. Our portfolio includes a hospital management system, fee-collection software and a donation management system.</p></div></details>
+          <details class="faq__item"><summary>Do you work with schools and institutions?<i aria-hidden="true"></i></summary><div><p>Yes. Many of our projects are for schools, colleges, foundations and local businesses in Maharashtra, and we are comfortable building for the way these organisations actually work.</p></div></details>
+          <details class="faq__item"><summary>How does a project start?<i aria-hidden="true"></i></summary><div><p>With a conversation — on a call or WhatsApp — about your goals. We then plan, design, develop, test and launch, and stay available for support. You can see the full journey in our process section.</p></div></details>
+          <details class="faq__item"><summary>Can you support the product after launch?<i aria-hidden="true"></i></summary><div><p>Yes. Maintenance, updates, hosting and technical support are part of what we offer, so your product keeps working as your needs change.</p></div></details>
+          <details class="faq__item"><summary>Can the software use Marathi or Urdu?<i aria-hidden="true"></i></summary><div><p>Yes. Our work includes interfaces in Marathi and Urdu as well as English, and we plan language needs with you at the start of a project.</p></div></details>
+          <details class="faq__item"><summary>How do I request a quote?<i aria-hidden="true"></i></summary><div><p>Send an enquiry from the contact form. It opens a ready-to-send WhatsApp message to us, and we reply with next steps.</p></div></details>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
     <section class="section section--dark contact" id="contact" aria-labelledby="contact-title">
       <div class="contact__aurora" aria-hidden="true"></div>
@@ -491,7 +638,7 @@
           <ul class="contact__list" role="list">
             <li data-reveal><a href="tel:+919689827518" class="c-item"><span class="c-ico"><svg><use href="#i-phone"/></svg></span><span><small>Call</small><strong>+91 96898 27518</strong></span></a></li>
             <li data-reveal><a href="https://wa.me/919689827518" target="_blank" rel="noopener noreferrer" class="c-item"><span class="c-ico"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><strong>+91 96898 27518</strong></span></a></li>
-            <li data-reveal><div class="c-item"><span class="c-ico"><svg><use href="#i-pin"/></svg></span><span><small>Based in</small><strong>Amalner, Maharashtra, India</strong></span></div></li>
+            <li data-reveal><a class="c-item" href="#location"><span class="c-ico"><svg><use href="#i-pin"/></svg></span><span><small>Visit our office</small><strong>Hasim Premji Complex, Amalner</strong></span></a></li>
           </ul>
         </div>
 
@@ -542,6 +689,32 @@
         </form>
       </div>
     </section>
+
+    <!-- ============ LOCATION / GOOGLE MAP ============ -->
+    <section class="section sheet location" id="location" aria-labelledby="location-title">
+      <div class="container location__grid">
+        <div class="location__info">
+          <p class="eyebrow" data-reveal>Visit us</p>
+          <h2 class="h2" id="location-title" data-split>Find us in <span class="serif accent">Amalner.</span></h2>
+          <address class="location__addr" data-reveal>
+            <strong>Future Dreams IT Resource</strong>
+            Office No. 17, Hasim Premji Complex,<br>Amalner, Dist. Jalgaon,<br>Maharashtra, India
+          </address>
+          <div class="location__btns" data-reveal>
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hasim%20Premji%20Complex%2C%20Amalner%2C%20Maharashtra" target="_blank" rel="noopener noreferrer" data-magnetic><span>Get directions</span><svg><use href="#i-arrow-ur"/></svg></a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Hasim%20Premji%20Complex%2C%20Amalner%2C%20Maharashtra" target="_blank" rel="noopener noreferrer" data-magnetic><span>Open in Google Maps</span></a>
+          </div>
+          <a class="location__call" href="tel:+919689827518" data-reveal><svg><use href="#i-phone"/></svg> +91 96898 27518</a>
+        </div>
+        <div class="map-card" data-tilt data-tilt-max="4" data-reveal="scale">
+          <div class="map-card__frame">
+            <div class="map-card__fallback" aria-hidden="true"><svg><use href="#i-pin"/></svg><span>Loading map…</span></div>
+            <iframe title="Future Dreams IT Resource location on Google Maps" src="https://www.google.com/maps?q=Hasim%20Premji%20Complex%2C%20Amalner%2C%20Maharashtra&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <div class="map-card__chip"><span class="pulse" aria-hidden="true"></span> Future Dreams IT Resource</div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -553,15 +726,14 @@
         </a>
         <p>Engineering Tomorrow. Creating Possibilities.</p>
       </div>
-      <nav class="footer__nav" aria-label="Footer">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#stack">Technology</a><a href="#process">Process</a><a href="#contact">Contact</a>
+      <div class="footer__col"><h3>[ Call us ]</h3><a href="tel:+919689827518">+91 96898 27518</a><a href="https://wa.me/919689827518" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+      <div class="footer__col"><h3>[ Visit us ]</h3><a href="#location">Office No. 17, Hasim Premji Complex,<br>Amalner, Dist. Jalgaon,<br>Maharashtra</a></div>
+      <nav class="footer__col footer__nav" aria-label="Footer"><h3>[ Navigation ]</h3>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
       </nav>
-      <div class="footer__contact">
-        <a href="tel:+919689827518">+91 96898 27518</a>
-        <span>Amalner, Maharashtra, India</span>
-      </div>
     </div>
-    <div class="container footer__legal">© <span id="year">2026</span> Future Dreams IT Resource. All rights reserved.</div>
+    <div class="footer__word" aria-hidden="true">Future Dreams</div>
+    <div class="container footer__legal"><span>© <span id="year">2026</span> Future Dreams IT Resource. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
   </footer>
 
   <a class="wa-fab" href="https://wa.me/919689827518" target="_blank" rel="noopener noreferrer" aria-label="Chat with Future Dreams on WhatsApp" data-cursor="Chat">
@@ -622,7 +794,9 @@
   <script src="js/vendor/three.min.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/hero3d.js" defer></script>
+  <script src="js/story3d.js" defer></script>
   <script src="js/portfolio.js" defer></script>
+  <script src="js/automation.js" defer></script>
   <script src="js/animations.js" defer></script>
 </body>
 </html>

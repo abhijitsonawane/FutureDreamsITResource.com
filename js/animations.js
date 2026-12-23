@@ -153,6 +153,16 @@
       });
     });
 
+    /* ---------- Statement: words light up with scroll ---------- */
+    $$('[data-words]').forEach(function (el) {
+      var txt = el.textContent.trim().split(/\s+/); el.setAttribute('aria-label', txt.join(' '));
+      el.innerHTML = txt.map(function (w) { return '<span class="sw" aria-hidden="true">' + w + '</span>'; }).join(' ');
+      gsap.fromTo($$('.sw', el), { opacity: 0.16 }, { opacity: 1, ease: 'none', stagger: 0.12,
+        scrollTrigger: { trigger: el, start: 'top 80%', end: 'bottom 55%', scrub: 0.6 } });
+    });
+
+    /* ---------- Map card tilt is handled by [data-tilt] ---------- */
+
     /* ---------- Scroll reveals ---------- */
     var reveals = $$('[data-reveal]');
     reveals.forEach(function (el) {

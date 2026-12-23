@@ -108,6 +108,61 @@
   sat(new THREE.SphereGeometry(1, 32, 32), glassBlue, -2.0, 3.0, -0.6, 0.22, [0, 0, 0], 0.7);
   if (small) { satList.slice(5).forEach(function (m) { m.visible = false; }); }
 
+
+  /* ---------- Floating UI panels (drawn in code — no images) ---------- */
+  function drawUi(kind) {
+    var c = document.createElement('canvas'); c.width = 1024; c.height = 512;
+    var g = c.getContext('2d'), W = 1024, H = 512, i;
+    function rr(x, y, w, h, r, fill) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); g.fillStyle = fill; g.fill(); }
+    var bg = g.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#16213A'); bg.addColorStop(1, '#0A101D');
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    rr(0, 0, W, 54, 0, 'rgba(255,255,255,.06)');
+    ['#FF5F57', '#FEBC2E', '#28C840'].forEach(function (col, k) { g.beginPath(); g.arc(28 + k * 24, 27, 7, 0, 6.3); g.fillStyle = col; g.fill(); });
+    rr(150, 14, 360, 26, 13, 'rgba(255,255,255,.08)');
+    if (kind === 'dash') {
+      rr(0, 54, 150, H - 54, 0, 'rgba(255,255,255,.04)');
+      for (i = 0; i < 7; i++) rr(22, 86 + i * 44, i === 0 ? 106 : 80 + (i * 13) % 26, 16, 8, i === 0 ? '#5278FF' : 'rgba(255,255,255,.14)');
+      var cols = ['#5278FF', '#FF9A3D', '#7C9BFF', '#5EC8FF'];
+      for (i = 0; i < 4; i++) { rr(178 + i * 208, 84, 192, 100, 16, 'rgba(255,255,255,.07)'); rr(196 + i * 208, 104, 60, 10, 5, 'rgba(255,255,255,.25)'); rr(196 + i * 208, 130, 110, 26, 8, cols[i]); }
+      rr(178, 208, 560, 270, 18, 'rgba(255,255,255,.05)');
+      var hs = [.4, .62, .5, .8, .58, .95, .7, .85, .6, .9];
+      hs.forEach(function (h, k) { var bh = h * 200; var gr = g.createLinearGradient(0, 470 - bh, 0, 470); gr.addColorStop(0, '#7C9BFF'); gr.addColorStop(1, '#3452D1'); rr(204 + k * 52, 462 - bh, 30, bh, 8, gr); });
+      rr(756, 208, 244, 270, 18, 'rgba(255,255,255,.05)');
+      g.strokeStyle = '#FF9A3D'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.arc(878, 330, 70, -1.2, 3.4); g.stroke();
+      g.strokeStyle = 'rgba(255,255,255,.14)'; g.beginPath(); g.arc(878, 330, 70, 3.4, 5.08); g.stroke();
+    } else if (kind === 'site') {
+      var hg = g.createLinearGradient(0, 54, W, 300); hg.addColorStop(0, '#2B47C8'); hg.addColorStop(1, '#101828'); g.fillStyle = hg; g.fillRect(0, 54, W, 250);
+      rr(70, 110, 420, 34, 10, 'rgba(255,255,255,.9)'); rr(70, 158, 330, 34, 10, 'rgba(255,255,255,.9)'); rr(70, 210, 250, 14, 7, 'rgba(255,255,255,.35)');
+      rr(70, 246, 150, 40, 20, '#FF9A3D'); rr(236, 246, 130, 40, 20, 'rgba(255,255,255,.2)');
+      g.beginPath(); g.arc(790, 180, 96, 0, 6.3); var og = g.createRadialGradient(760, 150, 10, 790, 180, 96); og.addColorStop(0, '#BFCDFF'); og.addColorStop(1, '#5278FF'); g.fillStyle = og; g.fill();
+      for (i = 0; i < 3; i++) { rr(60 + i * 316, 330, 296, 150, 18, 'rgba(255,255,255,.07)'); rr(84 + i * 316, 354, 48, 48, 14, ['#5278FF', '#FF9A3D', '#5EC8FF'][i]); rr(84 + i * 316, 420, 190, 12, 6, 'rgba(255,255,255,.3)'); rr(84 + i * 316, 444, 130, 10, 5, 'rgba(255,255,255,.16)'); }
+    } else {
+      for (i = 0; i < 5; i++) { rr(60, 84 + i * 84, 70, 56, 14, i % 2 ? 'rgba(255,255,255,.08)' : '#5278FF'); rr(150, 92 + i * 84, 380 - (i * 41) % 120, 14, 7, 'rgba(255,255,255,.4)'); rr(150, 118 + i * 84, 250 - (i * 29) % 90, 10, 5, 'rgba(255,255,255,.16)'); }
+      rr(580, 84, 400, 396, 20, 'rgba(255,255,255,.05)');
+      g.strokeStyle = '#7C9BFF'; g.lineWidth = 5; g.lineJoin = 'round'; g.beginPath();
+      [[610, 420], [680, 360], [750, 390], [820, 280], [890, 310], [950, 190]].forEach(function (pt, k) { k ? g.lineTo(pt[0], pt[1]) : g.moveTo(pt[0], pt[1]); }); g.stroke();
+      [[820, 280], [950, 190]].forEach(function (pt) { g.beginPath(); g.arc(pt[0], pt[1], 9, 0, 6.3); g.fillStyle = '#FF9A3D'; g.fill(); });
+    }
+    var tex = new THREE.CanvasTexture(c); tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 4; return tex;
+  }
+  if (!small) {
+    var bodyMat = new THREE.MeshPhysicalMaterial({ color: 0x101828, metalness: 0.6, roughness: 0.3, clearcoat: 1, envMapIntensity: 1 });
+    [
+      { k: 'dash', x: 4.1, y: 1.0, z: -1.2, s: 1.0, ry: -0.42, rx: 0.05, d: 1.2 },
+      { k: 'site', x: 2.9, y: -2.4, z: -0.6, s: 0.8, ry: -0.3, rx: -0.06, d: 1.6 },
+      { k: 'app', x: -2.6, y: 2.6, z: -2.2, s: 0.62, ry: 0.4, rx: 0.04, d: 0.9 }
+    ].forEach(function (d) {
+      var w = 2.6, h = w / 2, inner = new THREE.Group();
+      var body = new THREE.Mesh(new THREE.BoxGeometry(w + 0.1, h + 0.1, 0.07), bodyMat);
+      var face = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: drawUi(d.k), toneMapped: false }));
+      face.position.z = 0.04; inner.add(body, face); inner.rotation.set(d.rx, d.ry, 0);
+      var pivot = new THREE.Group(); pivot.add(inner);
+      pivot.position.set(d.x, d.y, d.z); pivot.scale.setScalar(d.s);
+      pivot.userData = { base: new THREE.Vector3(d.x, d.y, d.z), s: d.s, spin: [0, 0, 0], depth: d.d, ph: Math.random() * 6.28, sp: 0.5 + Math.random() * 0.4 };
+      sats.add(pivot); satList.push(pivot);
+    });
+  }
+
   /* ---------- Particles ---------- */
   var COUNT = small ? 220 : 520;
   var pg = new THREE.BufferGeometry();

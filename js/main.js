@@ -31,6 +31,8 @@
         FD.lenis.on('scroll', ScrollTrigger.update);
         gsap.ticker.add(function (t) { FD.lenis.raf(t * 1000); });
         gsap.ticker.lagSmoothing(0);
+        var mq = document.querySelector('.marquee'), sk = 0;
+        if (mq) FD.lenis.on('scroll', function (e) { var v = Math.max(-40, Math.min(40, e.velocity || 0)); sk += (v - sk) * 0.2; mq.style.transform = 'skewX(' + (-sk * 0.25).toFixed(2) + 'deg)'; });
       } else {
         (function raf(t) { FD.lenis.raf(t); requestAnimationFrame(raf); })(0);
       }
@@ -119,11 +121,11 @@
         if (!en.isIntersecting) return;
         var id = en.target.id;
         // "featured" belongs to "work" in the nav
-        var key = id === 'featured' ? 'work' : id === 'founder' ? 'about' : id;
+        var key = id === 'featured' ? 'work' : id === 'founder' ? 'about' : id === 'story' || id === 'ai' || id === 'problems' ? 'services' : id === 'reviews' ? 'why' : id === 'faq' ? 'process' : id === 'location' ? 'contact' : id;
         navLinks.forEach(function (l) { l.classList.toggle('is-active', l.getAttribute('href') === '#' + key); });
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    ['about', 'founder', 'services', 'work', 'featured', 'stack', 'why', 'process', 'contact'].forEach(function (id) {
+    ['about', 'founder', 'services', 'work', 'featured', 'stack', 'why', 'process', 'contact', 'story', 'ai', 'problems', 'reviews', 'faq', 'location'].forEach(function (id) {
       var el = document.getElementById(id); if (el) secIO.observe(el);
     });
     var heroIO = new IntersectionObserver(function (en) {

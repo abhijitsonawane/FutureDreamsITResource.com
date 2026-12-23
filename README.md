@@ -38,3 +38,14 @@ Open `js/portfolio.js` and edit the `PROJECTS` array. To add one, save its scree
 
 ## Accessibility & performance
 Semantic landmarks, skip link, keyboard-operable modal/lightbox (Esc, arrow keys, focus trap), `aria-pressed` filters, `prefers-reduced-motion` respected (no preloader, no smooth-scroll, static tech grid, no auto-rotation), lazy-loaded WebP images with width/height set, WebGL pauses when the hero is off-screen.
+
+
+## Premium upgrade notes
+- **Office address & map:** the Location section (`#location`) shows "Office No. 17, Hasim Premji Complex, Amalner" and embeds Google Maps (search-based embed, no API key). Please open the map once on the live site and confirm the pin is exact; for a precise pin, replace the iframe `src` with Google Maps → Share → Embed a map.
+- **3D story** (`js/story3d.js`): a second Three.js scene driven by scroll. Falls back to a plain list with reduced-motion or no WebGL.
+- **3D showcase ring** (`initShowcase` in `js/portfolio.js`): built from the `PROJECTS` array — drag, click to open.
+- **Hero 3D panels** are drawn in code (canvas textures: dashboard, website and app UIs) — no images, works from file:// too. Real project screenshots are used only in the portfolio.
+- **AI & Automation playground** (`#ai`, `js/automation.js`): three example workflows (fee reminders, clinic appointments, donation receipts) that run step by step, plus a pointer-reactive canvas network. Edit the `SCN` object to change the flows.
+- Email and social links are intentionally omitted until supplied.
+- **Reviews** (`#reviews`): the four quotes and the "5.0 · 6 Google reviews" badge are real Google Business Profile reviews supplied by the owner. Update the text/badge in `index.html` when new reviews arrive.
+- **Founder section**, **"Problems we solve"** (`#problems`) and **FAQ** (`#faq`) were added; the footer uses bracketed labels and a large wordmark. The marquee skews slightly with scroll speed (smooth-scroll only).
